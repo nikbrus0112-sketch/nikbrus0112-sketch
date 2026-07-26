@@ -21,7 +21,8 @@ happening under the hood rather than just calling library functions:
 - **[encoder](https://github.com/nikbrus0112-sketch/encoder)** — a byte-pair 
   encoding tokenizer, including a basic version implemented independently 
   from first principles before seeing any reference code
-
+- **[gridworld-vdn](https://github.com/nikbrus0112-sketch/gridworld)** - Cooperative multi-agent RL from scratch - DQN, Independent Q-Learning, and Value Decomposition Networks (VDN) in a gridworld, comparing coordination under a shared team reward. Diagnosed and fixed a discount-factor bug causing suboptimal pathing, achieving 100% success across 1000 evaluation episodes.
+  
 ## Outside of code
 
 Former competitive distance swimmer (500/1000/1650 free), recruited to swim 
